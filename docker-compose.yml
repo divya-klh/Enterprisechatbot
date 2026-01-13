@@ -1,0 +1,12 @@
+services:
+  chatbot:
+    build: .
+    container_name: enterprise-chatbot
+    command: python3 main.py
+    stdin_open: true
+    tty: true
+  
+  tests:
+    build: .
+    container_name: enterprise-chatbot-tests
+    command: ./run_tests.sh
